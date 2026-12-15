@@ -2,6 +2,14 @@
 
 Aplicación de la práctica de bases de datos NoSQL. React muestra el catálogo, las fichas y los resultados. La API en JavaScript con Node.js y Express consulta Redis para obtener los datos de la red.
 
+## Reporte y capturas
+
+El reporte incluye el objetivo, la arquitectura, el modelo de datos, las consultas, las instrucciones de ejecución y cinco capturas del sistema funcionando.
+
+- [Reporte editable en Word](docs/Reporte_Red_de_viaje_Escenario_2.docx)
+- [Reporte en PDF](docs/Reporte_Red_de_viaje_Escenario_2.pdf)
+- [Capturas originales](docs/capturas/)
+
 ## Arranque local
 
 Necesitas Node.js 22.12 o posterior y Docker Desktop en ejecución.
