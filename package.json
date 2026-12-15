@@ -1,0 +1,23 @@
+{
+  "name": "escenario-2-red-de-viaje",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "dev": "vite",
+    "api": "node --env-file-if-exists=.env server/index.js",
+    "seed": "node --env-file-if-exists=.env server/seed.js",
+    "build": "vite build",
+    "start": "npm run api"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "redis": "^5.8.0"
+  },
+  "devDependencies": {
+    "vite": "^7.1.0"
+  }
+}
