@@ -179,6 +179,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #347b66; outline-offs
 .panel { padding: 24px; }
 .query { margin-top: 28px; }
 .query .button { margin-top: 18px; }
+.query-error .button { margin-top: 12px; }
 .results { margin-top: 16px; background: var(--tint); }
 .results p { color: var(--muted); }
 .result-list { list-style: none; margin: 14px 0 0; padding: 0; }
